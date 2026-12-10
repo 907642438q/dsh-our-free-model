@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>经济学 A4 速记卡</title>
+<style>
+@page{size:A4; margin:6mm;}
+*{box-sizing:border-box;}
+html{-webkit-print-color-adjust:exact; print-color-adjust:exact;}
+body{margin:0;color:#1a2332;font-family:"Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei",sans-serif;
+     font-size:7.3pt;line-height:1.38;}
+.page{width:198mm;height:285mm;overflow:hidden;page-break-after:always;}
+.page:last-child{page-break-after:auto;}
+.head{border-bottom:1.2mm solid #1a2332;padding-bottom:.8mm;margin-bottom:1.2mm;}
+.head h1{font-size:12pt;margin:0;letter-spacing:.3px;}
+.head .sub{font-size:6.9pt;color:#5f6b7a;}
+.head .right{float:right;font-size:6.2pt;color:#b23a2e;font-weight:700;margin-top:1mm;}
+table.layout{width:100%;height:calc(100% - 8mm);table-layout:fixed;border-collapse:collapse;}
+td.col{width:33.33%;vertical-align:top;padding:0 1.5mm;border-right:.2mm solid #d9d2c3;}
+td.col:last-child{border-right:none;}
+h2{font-size:8.5pt;background:#1a2332;color:#fff;padding:.7mm 1.2mm;margin:1.1mm 0 .7mm;border-radius:.6mm;}
+h2.red{background:#b23a2e;} h2.teal{background:#1f6f78;} h2.gold{background:#a8790f;}
+h3{font-size:7.7pt;color:#b23a2e;margin:.9mm 0 .3mm;}
+p{margin:.25mm 0;}
+ul,ol{margin:.2mm 0 .2mm 3mm;padding:0;}
+li{margin:.18mm 0;}
+b{font-weight:700;}
+.formula{background:#f7f3ea;border-left:.9mm solid #a8790f;padding:.7mm 1.1mm;margin:.7mm 0;}
+.formula p{margin:.15mm 0;}
+.answer{background:#e6f1f0;border-left:.9mm solid #1f6f78;padding:.7mm 1.1mm;margin:.7mm 0;}
+.warn{background:#f6e4e0;border-left:.9mm solid #b23a2e;padding:.7mm 1.1mm;margin:.7mm 0;}
+.mini{width:100%;border-collapse:collapse;font-size:6.8pt;margin:.6mm 0;}
+.mini th{background:#1a2332;color:#fff;padding:.35mm .5mm;border:.2mm solid #3a4452;text-align:left;}
+.mini td{padding:.3mm .5mm;border:.2mm solid #d9d2c3;vertical-align:top;}
+.mini tr:nth-child(even) td{background:#fbf9f4;}
+.tiny{font-size:6.5pt;color:#5f6b7a;}
+.center{text-align:center;}
+.frac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.02;font-size:.94em;margin:0 1px;}
+.frac .num{display:block;border-bottom:.2mm solid currentColor;padding:0 1px;}
+.frac .den{display:block;padding:0 1px;}
+.hr{border-top:.2mm dashed #d9d2c3;margin:.8mm 0;}
+.k{color:#1f6f78;font-weight:700;}
+.r{color:#b23a2e;font-weight:700;}
+.g{color:#a8790f;font-weight:700;}
+.box{border:.2mm solid #d9d2c3;padding:.7mm 1mm;margin:.6mm 0;}
+.two{column-count:2;column-gap:2.5mm;}
+.two li{break-inside:avoid;}
+.foot{font-size:5.7pt;color:#7a8494;text-align:center;margin-top:.6mm;}
+</style>
+</head>
+<body>
+
+<!-- ================= PAGE 1: MICRO ================= -->
+<div class="page">
+  <div class="head">
+    <span class="right">正面 · 微观</span>
+    <h1>经济学 A4 速记卡</h1>
+    <div class="sub">考试：单选 30×1｜计算 6×5｜论述 4×10｜可带 1 张 A4（建议正反面打印）</div>
+  </div>
+
+  <table class="layout">
+    <tr>
+      <!-- COLUMN 1 -->
+      <td class="col">
+        <h2>一、消费者：UMP / EMP / 对偶</h2>
+        <div class="formula">
+          <p><b>UMP：</b>max U(x₁,x₂)　s.t. p₁x₁+p₂x₂=m</p>
+          <p>FOC：<b>MU₁/p₁=MU₂/p₂=λ</b><br>⇔ <b>MRS=MU₁/MU₂=p₁/p₂</b></p>
+        </div>
+        <p><b>Cobb-Douglas：</b>U=x₁<sup>α</sup>x₂<sup>β</sup>，A=α+β</p>
+        <div class="formula">
+          <p>x₁=<span class="frac"><span class="num">α</span><span class="den">A</span></span>·<span class="frac"><span class="num">m</span><span class="den">p₁</span></span>，　x₂=<span class="frac"><span class="num">β</span><span class="den">A</span></span>·<span class="frac"><span class="num">m</span><span class="den">p₂</span></span></p>
+          <p>V=C·m<sup>A</sup>/(p₁<sup>α</sup>p₂<sup>β</sup>)，C=(α/A)<sup>α</sup>(β/A)<sup>β</sup></p>
+        </div>
+        <p><b>罗伊等式：</b>x<sub>i</sub>=−<span class="frac"><span class="num">∂V/∂p<sub>i</sub></span><span class="den">∂V/∂m</span></span>；V 关于(p,m)<b>0 次齐次</b>。</p>
+
+        <h2 class="teal">二、EMP：希克斯需求 / 支出函数</h2>
+        <div class="formula">
+          <p>min p₁x₁+p₂x₂　s.t. U(x₁,x₂)=ū；<br>FOC 仍是 MU₁/MU₂=p₁/p₂。</p>
+          <p>解出 <b>x<sup>h</sup>(p,ū)</b>；<b>e(p,ū)=p·x<sup>h</sup></b>。</p>
+          <p><b>谢泼德：</b>∂e/∂p<sub>i</sub>=x<sub>i</sub><sup>h</sup>；e 关于 p <b>1 次齐次</b>。</p>
+        </div>
+        <p><b>对偶：</b>x<sup>h</sup>(p,ū)=x(p,e(p,ū))；x(p,m)=x<sup>h</sup>(p,V(p,m))；e(p,V)=m；V(p,e)=ū。</p>
+        <p><b>斯勒茨基：</b>∂x<sub>i</sub>/∂p<sub>j</sub>=∂x<sub>i</sub><sup>h</sup>/∂p<sub>j</sub>−x<sub>j</sub>∂x<sub>i</sub>/∂m。</p>
+        <p class="tiny">替代效应为负；收入效应可正可负；吉芬：收入效应为负且大于替代效应。</p>
+
+        <h2 class="gold">三、CES（拓展）</h2>
+        <div class="formula">
+          <p>U=(x₁<sup>ρ</sup>+x₂<sup>ρ</sup>)<sup>1/ρ</sup>，σ=1/(1−ρ)</p>
+          <p>x<sub>i</sub>=m p<sub>i</sub><sup>−σ</sup>/(p₁<sup>1−σ</sup>+p₂<sup>1−σ</sup>)</p>
+          <p>V=m[p₁<sup>1−σ</sup>+p₂<sup>1−σ</sup>]<sup>1/(1−σ)</sup></p>
+        </div>
+
+        <h2>四、生产者：成本最小 / 利润最大</h2>
+        <div class="formula">
+          <p><b>成本最小：</b>min wL+rK s.t. F(K,L)=Q；<br><b>MP<sub>L</sub>/MP<sub>K</sub>=w/r</b>。</p>
+          <p>Q=K<sup>0.5</sup>L<sup>0.5</sup>：L<sup>c</sup>=Q√(r/w)，K<sup>c</sup>=Q√(w/r)，<b>C=2Q√(wr)</b>。</p>
+          <p><b>利润最大：</b>max pF−wL−rK；<b>p·MP<sub>K</sub>=r，p·MP<sub>L</sub>=w</b>。</p>
+          <p><b>霍特林：</b>∂π/∂p=Q，∂π/∂w=−L，∂π/∂r=−K；π 关于价格 <b>1 次齐次</b>。</p>
+        </div>
+        <p class="tiny">Cobb-Douglas 成本：C=Q<sup>1/A</sup>[(α/β)<sup>β/A</sup>+(β/α)<sup>α/A</sup>]w<sup>α/A</sup>r<sup>β/A</sup>，A=α+β。</p>
+
+        <h2 class="red">五、齐次性一张表</h2>
+        <table class="mini">
+          <tr><th>函数</th><th>次数</th></tr>
+          <tr><td>需求 x(p,m)、x<sup>h</sup>(p,ū)</td><td>价格 0 次</td></tr>
+          <tr><td>间接效用 V(p,m)</td><td>(p,m) 0 次</td></tr>
+          <tr><td>支出 e、成本 C</td><td>价格 1 次</td></tr>
+          <tr><td>利润 π(p,w,r)</td><td>价格 1 次</td></tr>
+          <tr><td>Q=AK<sup>α</sup>L<sup>β</sup></td><td>α+β 次</td></tr>
+        </table>
+      </td>
+
+      <!-- COLUMN 2 -->
+      <td class="col">
+        <h2>六、市场结构：必背公式</h2>
+        <table class="mini">
+          <tr><th>结构</th><th>均衡条件 / 结果</th></tr>
+          <tr><td>完全竞争</td><td>P=MC；短期 P≥AVC 才生产；长期 P=min LAC，π=0</td></tr>
+          <tr><td>垄断</td><td>MR=MC 定 Q，D 读 P；P&gt;MC；(P−MC)/P=1/|E<sub>d</sub>|</td></tr>
+          <tr><td>古诺</td><td>q<sub>i</sub>=(a−c)/(3b)，P=(a+2c)/3，π<sub>i</sub>=(a−c)²/(9b)</td></tr>
+          <tr><td>斯塔克伯格</td><td>q<sub>L</sub>=(a−c)/(2b)，q<sub>F</sub>=(a−c)/(4b)，P=(a+3c)/4</td></tr>
+          <tr><td>伯特兰</td><td>同质产品 P=MC，π=0（伯特兰悖论）</td></tr>
+        </table>
+        <p class="tiny">需求 P=a−bQ，两家 MC=c；斯塔克伯格领导者利润 (a−c)²/(8b)，追随者 (a−c)²/(16b)。</p>
+
+        <h2 class="red">七、古诺 / 斯塔克伯格：课堂数字</h2>
+        <p>P=100−q₁−q₂，C₁=10q₁，C₂=q₂²。</p>
+        <div class="formula">
+          <p><b>古诺：</b>q₁=(90−q₂)/2，q₂=(100−q₁)/4</p>
+          <p>⇒ q₁≈37.14，q₂≈15.71，P≈47.14，π₁≈1379，π₂≈493。</p>
+          <p><b>斯塔克伯格（厂商2领导）：</b>π₂=55q₂−1.5q₂²</p>
+          <p>⇒ q₂≈18.33，q₁≈35.83，P≈45.83，π₁≈1284，π₂≈504。</p>
+        </div>
+        <p class="tiny">先行者优势：领导者产量↑、利润↑；追随者产量↓、利润↓；总产量↑、价格↓。</p>
+
+        <h2 class="gold">八、完全竞争 / 垄断：课堂例题</h2>
+        <p><b>完全竞争：</b>Q<sub>d</sub>=100−10P，Q<sub>s</sub>=−20+5P ⇒ P=8，Q=20；TC=Q³−4Q²+10Q+20，MC=3Q²−8Q+10；P=MC ⇒ Q=(4+√10)/3≈2.39。</p>
+        <p><b>垄断：</b>P=100−10Q，TC 同上；MR=100−20Q=MC ⇒ 3Q²+12Q−90=0 ⇒ Q≈3.83，P≈61.7，π≈180。</p>
+
+        <h2 class="teal">九、税负分担</h2>
+        <div class="formula">
+          <p><b>P<sub>d</sub>=P<sub>s</sub>+t</b>；Q<sub>d</sub>(P<sub>d</sub>)=Q<sub>s</sub>(P<sub>s</sub>)。</p>
+          <p>消费者承担=<span class="frac"><span class="num">E<sub>s</sub></span><span class="den">E<sub>s</sub>+|E<sub>d</sub>|</span></span>，生产者承担=<span class="frac"><span class="num">|E<sub>d</sub>|</span><span class="den">E<sub>s</sub>+|E<sub>d</sub>|</span></span>。</p>
+        </div>
+        <p><b>例：</b>Q<sub>d</sub>=120−2P，Q<sub>s</sub>=3P−30，t=10 ⇒ P₀=30，Q₀=60；P<sub>s</sub>=26，P<sub>d</sub>=36，Q=48；消费者 6（60%），生产者 4（40%）；DWL≈60。</p>
+        <p class="tiny">谁弹性小，谁承担多；向谁征税不改变归属。</p>
+
+        <h2>十、规模报酬 / 欧拉</h2>
+        <div class="formula">
+          <p>f(tx)=t<sup>k</sup>f(x)；Q=AK<sup>α</sup>L<sup>β</sup> 为 α+β 次。</p>
+          <p>欧拉：K·MP<sub>K</sub>+L·MP<sub>L</sub>=(α+β)Q。</p>
+          <p>Q=K<sup>0.5</sup>L<sup>0.5</sup>：投入×5 ⇒ 产出×5（规模报酬不变）。</p>
+        </div>
+        <p class="tiny">规模报酬：长期、全部要素同比例；边际报酬递减：短期、一种要素。</p>
+
+        <h2 class="gold">十一、消费者课堂例题</h2>
+        <p>U=x₁³x₂⁵，p₁=4，p₂=6，m=160：3x₂/(5x₁)=4/6 ⇒ x₂=(10/9)x₁；4x₁+6x₂=160 ⇒ <b>x₁=15，x₂=50/3</b>。</p>
+        <p>V=C·m⁸/(p₁³p₂⁵)，C=(3/8)³(5/8)⁵；−V<sub>p₁</sub>/V<sub>m</sub>=(3/8)m/p₁=15。</p>
+      </td>
+
+      <!-- COLUMN 3 -->
+      <td class="col">
+        <h2 class="red">十二、六个图的画图口诀</h2>
+        <div class="box">
+          <p><b>1 税负：</b>D 向下、S 向上、S+t 上移；标 P<sub>d</sub>、P<sub>s</sub>、P₀、Q₁、Q₀；两块负担矩形 + DWL 三角。</p>
+        </div>
+        <div class="box">
+          <p><b>2 垄断：</b>D=AR 向下、MR 更陡、MC；MR=MC 定 Q<sub>m</sub>，D 读 P<sub>m</sub>；P=MC 定 Q<sub>c</sub>；标 DWL。</p>
+        </div>
+        <div class="box">
+          <p><b>3 古诺：</b>两条反应函数，交点古诺；斯塔克伯格点在追随者反应函数上；标先行者优势。</p>
+        </div>
+        <div class="box">
+          <p><b>4 消费者：</b>预算线、两条无差异曲线、切点 E；标 MRS=p₁/p₂；角点解说明。</p>
+        </div>
+        <div class="box">
+          <p><b>5 索洛：</b>f(k)、sf(k)、(n+g+δ)k；交点 k*；黄金律切线斜率 n+g+δ；标 c*。</p>
+        </div>
+        <div class="box">
+          <p><b>6 IS-LM：</b>IS 向下、LM 向上；财政 IS 右移、挤出箭头；货币 LM 右移、r↓Y↑。</p>
+        </div>
+
+        <h2 class="teal">十三、论述题四步模板</h2>
+        <p><b>① 定义：</b>一句话说清概念/假设。<br>
+           <b>② 图形：</b>坐标、曲线、均衡点、关键区域。<br>
+           <b>③ 公式：</b>写出核心条件与比较静态。<br>
+           <b>④ 结论：</b>分 2—3 点写效率/政策含义。</p>
+        <p class="tiny">10 分题：4—6 个要点，每点 2—3 行；图占分，先画图。</p>
+
+        <h2 class="gold">十四、单选高频判断</h2>
+        <ol class="two" style="font-size:6.8pt;">
+          <li>机会成本=放弃的最高价值。</li>
+          <li>需求量变动沿曲线；需求变动移曲线。</li>
+          <li>税负由弹性小的一方承担多。</li>
+          <li>完全竞争短期停业 P=min AVC。</li>
+          <li>长期 P=min LAC，经济利润零。</li>
+          <li>垄断 MR&lt;AR，P&gt;MC。</li>
+          <li>|E<sub>d</sub>|&lt;1 区间垄断不生产。</li>
+          <li>古诺是纳什均衡。</li>
+          <li>斯塔克伯格有先行者优势。</li>
+          <li>伯特兰同质品 P=MC。</li>
+          <li>规模报酬 vs 边际报酬。</li>
+          <li>需求 0 次；V 0 次。</li>
+          <li>e、C、π 一次齐次。</li>
+          <li>罗伊等式有负号。</li>
+          <li>霍特林要素价格带负号。</li>
+          <li>替代效应为负。</li>
+          <li>吉芬：收入效应负且大。</li>
+          <li>索洛 s 只有水平效应。</li>
+          <li>黄金律 f′(k)=n+g+δ。</li>
+          <li>LM 越陡，挤出越大。</li>
+          <li>流动性陷阱：财政有效。</li>
+          <li>古典区域：财政完全挤出。</li>
+          <li>货币传导 M↑→r↓→I↑→Y↑。</li>
+          <li>自动稳定器。</li>
+          <li>只有财政政策有“挤出”说法。</li>
+        </ol>
+
+        <h2>十五、时间分配</h2>
+        <table class="mini">
+          <tr><th>时段</th><th>动作</th></tr>
+          <tr><td>0—30′</td><td>单选 30 题，先做会的，最后统一填</td></tr>
+          <tr><td>30—70′</td><td>计算 6 题，写目标函数+步骤</td></tr>
+          <tr><td>70—110′</td><td>论述 4 题，先画图再写要点</td></tr>
+          <tr><td>110—120′</td><td>检查单位、正负号、漏题</td></tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+  <div class="foot">正面 · 微观｜配套《经济学考前复习资料》使用</div>
+</div>
+
+<!-- ================= PAGE 2: MACRO + TEMPLATES ================= -->
+<div class="page">
+  <div class="head">
+    <span class="right">反面 · 宏观 + 论述</span>
+    <h1>经济学 A4 速记卡</h1>
+    <div class="sub">索洛 · IS-LM · 财政/货币 · 六道论述模板 · 最后检查</div>
+  </div>
+
+  <table class="layout">
+    <tr>
+      <!-- COLUMN 1 -->
+      <td class="col">
+        <h2>一、索洛模型</h2>
+        <div class="formula">
+          <p>Y=K<sup>α</sup>(AL)<sup>1−α</sup>，y=Y/(AL)=k<sup>α</sup>，k=K/(AL)。</p>
+          <p><b>dk/dt = s f(k) − (n+g+δ)k</b></p>
+          <p>稳态：s f(k*)=(n+g+δ)k*<br>⇒ <b>k*=[s/(n+g+δ)]<sup>1/(1−α)</sup></b>，<b>y*=k*<sup>α</sup></b>。</p>
+          <p>稳态消费：c*=(1−s)y*。</p>
+        </div>
+        <h3>黄金律</h3>
+        <div class="formula">
+          <p><b>f′(k<sub>g</sub>)=n+g+δ</b>；Cobb-Douglas：αk<sup>α−1</sup>=n+g+δ</p>
+          <p><br>⇒ k<sub>g</sub>=[α/(n+g+δ)]<sup>1/(1−α)</sup>，<b>s<sub>g</sub>=α</b>。</p>
+        </div>
+        <h3>比较静态</h3>
+        <ul>
+          <li>s↑ ⇒ k*、y*↑；c* 可能↑或↓；只有水平效应，无长期增长效应。</li>
+          <li>n↑、g↑、δ↑ ⇒ k*、y*↓。</li>
+          <li>g↑ ⇒ 人均产出长期增长率↑（唯一持续增长源）。</li>
+        </ul>
+        <h3>课堂数值</h3>
+        <p>α=0.5，s=0.4，n+g+δ=0.1 ⇒ k*=16，y*=4，c*=2.4；黄金律 k<sub>g</sub>=25，s<sub>g</sub>=0.5，c<sub>g</sub>=2.5。</p>
+        <p class="tiny">增长核算：g<sub>Y</sub>=αg<sub>K</sub>+(1−α)(g<sub>L</sub>+g<sub>A</sub>)；或 g<sub>Y/L</sub>=αg<sub>K/L</sub>+g<sub>A</sub>。</p>
+
+        <h2 class="teal">二、IS-LM 方程</h2>
+        <div class="formula">
+          <p><b>IS：</b>Y=C+I+G+NX，C=α+β(Y−T)，T=T₀+tY，I=e−dr，NX=x₀−γY。</p>
+          <p>Y=[α−βT₀+e+G+x₀−dr]/[1−β(1−t)+γ]。</p>
+          <p><b>LM：</b>M/P=kY−hr ⇒ r=(kY−M/P)/h。</p>
+        </div>
+        <h3>政策乘数</h3>
+        <div class="formula">
+          <p>财政：<span class="frac"><span class="num">ΔY</span><span class="den">ΔG</span></span>=<span class="frac"><span class="num">h</span><span class="den">h(1−β(1−t)+γ)+dk</span></span>=<span class="frac"><span class="num">1</span><span class="den">1−β(1−t)+γ+dk/h</span></span>。</p>
+          <p>货币：<span class="frac"><span class="num">ΔY</span><span class="den">Δ(M/P)</span></span>=<span class="frac"><span class="num">d</span><span class="den">h(1−β(1−t)+γ)+dk</span></span>。</p>
+        </div>
+        <h3>挤出效应</h3>
+        <p>G↑ ⇒ IS 右 ⇒ Y↑ ⇒ 货币交易需求↑ ⇒ r↑ ⇒ I↓。挤出=简单乘数×ΔG−实际 ΔY。</p>
+        <ul>
+          <li>d↑、k↑ ⇒ 挤出↑；h↑ ⇒ 挤出↓。</li>
+          <li>LM 垂直（h→0，古典）：完全挤出。</li>
+          <li>LM 水平（h→∞，流动性陷阱）：无挤出。</li>
+        </ul>
+        <h3>课堂数值</h3>
+        <p>IS：Y=1550−50r；LM：Y=200+10r ⇒ r=22.5，Y=425。G+50 ⇒ Y=466.7，ΔY=41.7，挤出=208.3；M/P+50 ⇒ Y=508.3，ΔY=83.3。</p>
+      </td>
+
+      <!-- COLUMN 2 -->
+      <td class="col">
+        <h2 class="red">三、论述模板 1：税负分担</h2>
+        <p><b>① 定义：</b>从量税 t，税楔 P<sub>d</sub>=P<sub>s</sub>+t。</p>
+        <p><b>② 图：</b>D、S、S+t；P<sub>d</sub>、P<sub>s</sub>、P₀、Q₁、Q₀；两块矩形+DWL。</p>
+        <p><b>③ 公式：</b>消费者 E<sub>s</sub>/(E<sub>s</sub>+|E<sub>d</sub>|)，生产者 |E<sub>d</sub>|/(E<sub>s</sub>+|E<sub>d</sub>|)。</p>
+        <p><b>④ 结论：</b>弹性小者承担多；向谁征无关；数量↓、DWL。</p>
+
+        <h2 class="red">四、论述模板 2：垄断效率</h2>
+        <p><b>① 特征：</b>独家、壁垒、价格制定者、P&gt;MR。</p>
+        <p><b>② 图：</b>D=AR、MR、MC；MR=MC→Q<sub>m</sub>，D→P<sub>m</sub>；P=MC→Q<sub>c</sub>；DWL。</p>
+        <p><b>③ 公式：</b>MR=MC；勒纳 (P−MC)/P=1/|E<sub>d</sub>|。</p>
+        <p><b>④ 结论：</b>产量低、价格高、DWL；但看规模经济/创新；规制 P=MC、P=AC、反垄断。</p>
+
+        <h2 class="red">五、论述模板 3：寡头三模型</h2>
+        <p><b>① 背景：</b>少数厂商、策略互依、纳什均衡。</p>
+        <p><b>② 图：</b>两条反应函数；古诺交点；斯塔克伯格点在追随者 BR 上。</p>
+        <p><b>③ 公式：</b>古诺 q<sub>i</sub>=(a−c)/(3b)；斯塔克伯格 q<sub>L</sub>=(a−c)/(2b)，q<sub>F</sub>=(a−c)/(4b)；伯特兰 P=MC。</p>
+        <p><b>④ 结论：</b>斯塔克伯格总产量↑、价格↓、领导者利润↑；伯特兰悖论；差异化可缓解。</p>
+
+        <h2 class="red">六、论述模板 4：消费者对偶</h2>
+        <p><b>① 两个问题：</b>UMP 钱给定效用最大；EMP 效用给定支出最小。</p>
+        <p><b>② 图：</b>预算线+无差异曲线切点；MRS=p₁/p₂。</p>
+        <p><b>③ 公式：</b>x(p,m)、V(p,m)；x<sup>h</sup>(p,ū)、e(p,ū)；Roy、Shephard；四个对偶恒等式。</p>
+        <p><b>④ 结论：</b>同一偏好的两种问法；V 与 e 互为反函数；Slutsky 分解。</p>
+
+        <h2 class="teal">七、论述模板 5：索洛</h2>
+        <p><b>① 假设：</b>CRS、储蓄率 s、折旧 δ、人口 n、技术 g。</p>
+        <p><b>② 图：</b>f(k)、sf(k)、(n+g+δ)k；交点 k*；黄金律切线；c*。</p>
+        <p><b>③ 公式：</b>dk/dt=sf(k)−(n+g+δ)k；k*、y*；f′(k<sub>g</sub>)=n+g+δ，s<sub>g</sub>=α。</p>
+        <p><b>④ 结论：</b>s 有水平效应、无长期增长效应；g 是持续增长源；过度储蓄降低 c*。</p>
+
+        <h2 class="teal">八、论述模板 6：财政/货币</h2>
+        <p><b>① 机制：</b>财政 IS 右移；货币 LM 右移。</p>
+        <p><b>② 图：</b>IS-LM；财政标挤出箭头；货币标 r↓、Y↑。</p>
+        <p><b>③ 公式：</b>财政乘数 h/[h(1−β(1−t)+γ)+dk]；货币乘数 d/[h(1−β(1−t)+γ)+dk]。</p>
+        <p><b>④ 结论：</b>财政推高 r、挤出 I；货币降低 r、刺激 I；极端情形与政策搭配。</p>
+      </td>
+
+      <!-- COLUMN 3 -->
+      <td class="col">
+        <h2 class="gold">九、论述题万能结构（10 分）</h2>
+        <div class="box">
+          <p><b>第 1 段（2 分）：</b>定义 + 假设 + 要回答的问题。</p>
+          <p><b>第 2 段（3 分）：</b>画图，标清坐标、曲线、均衡点、关键区域。</p>
+          <p><b>第 3 段（3 分）：</b>写公式/机制，做比较静态（谁变、怎么变）。</p>
+          <p><b>第 4 段（2 分）：</b>分点结论：效率、福利、政策含义。</p>
+        </div>
+        <p class="tiny">如果时间不够：图 + 三条结论，也比纯文字强。</p>
+
+        <h2 class="red">十、最后检查清单</h2>
+        <ul>
+          <li>计算题：目标函数写了吗？约束写了吗？FOC 写了吗？</li>
+          <li>正负号：罗伊等式、霍特林要素价格、替代效应、DWL。</li>
+          <li>图形：横纵轴、曲线标签、均衡点、阴影区域。</li>
+          <li>单位：价格、数量、货币单位；百分比 vs 小数。</li>
+          <li>论述：有没有图？有没有公式？有没有分点结论？</li>
+          <li>单选：不空题；不会的先标记，最后统一填。</li>
+        </ul>
+
+        <h2 class="teal">十一、易混概念对照</h2>
+        <table class="mini">
+          <tr><th>易混</th><th>区别</th></tr>
+          <tr><td>规模报酬 vs 边际报酬</td><td>长期全部要素 vs 短期一种要素</td></tr>
+          <tr><td>需求变动 vs 需求量变动</td><td>曲线移动 vs 沿曲线移动</td></tr>
+          <tr><td>替代效应 vs 收入效应</td><td>相对价格 vs 实际收入</td></tr>
+          <tr><td>会计利润 vs 经济利润</td><td>只扣显性成本 vs 再扣隐性成本</td></tr>
+          <tr><td>挤出效应 vs 乘数效应</td><td>利率上升减少 I vs G 直接增加 Y</td></tr>
+          <tr><td>索洛水平效应 vs 增长效应</td><td>s 提高 y* vs g 提高增长率</td></tr>
+        </table>
+
+        <h2 class="gold">十二、公式默写（进考场前）</h2>
+        <div class="formula">
+          <p>1 MRS=MU₁/MU₂=p₁/p₂</p>
+          <p>2 x<sub>i</sub>=α<sub>i</sub>m/(Σα p<sub>i</sub>)</p>
+          <p>3 x<sub>i</sub>=−V<sub>p<sub>i</sub></sub>/V<sub>m</sub></p>
+          <p>4 ∂e/∂p<sub>i</sub>=x<sub>i</sub><sup>h</sup></p>
+          <p>5 MP<sub>L</sub>/MP<sub>K</sub>=w/r</p>
+          <p>6 ∂π/∂p=Q，∂π/∂w=−L</p>
+          <p>7 MR=MC；P=MC</p>
+          <p>8 q<sub>i</sub>=(a−c)/(3b)</p>
+          <p>9 dk/dt=sf(k)−(n+g+δ)k</p>
+          <p>10 f′(k<sub>g</sub>)=n+g+δ</p>
+          <p>11 ΔY/ΔG=1/[1−β(1−t)+γ+dk/h]</p>
+          <p>12 消费者税负=E<sub>s</sub>/(E<sub>s</sub>+|E<sub>d</sub>|)</p>
+        </div>
+
+        <h2 class="red">十三、考试时间</h2>
+        <table class="mini">
+          <tr><th>题型</th><th>分值</th><th>建议</th></tr>
+          <tr><td>单选 30</td><td>30</td><td>30 分钟</td></tr>
+          <tr><td>计算 6</td><td>30</td><td>40 分钟</td></tr>
+          <tr><td>论述 4</td><td>40</td><td>40 分钟</td></tr>
+          <tr><td>检查</td><td>—</td><td>10 分钟</td></tr>
+        </table>
+        <p class="tiny">祝考试顺利。带好 A4、计算器、学生证。</p>
+      </td>
+    </tr>
+  </table>
+  <div class="foot">反面 · 宏观 + 论述｜配套《经济学考前复习资料》使用</div>
+</div>
+
+</body>
+</html>
